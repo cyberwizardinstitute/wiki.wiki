@@ -23,6 +23,14 @@ I think it makes sense for orientation activities (introducing the format, insta
 
 If you can plan this far in advance, dates for your presentation and mentoring would be good to make sure we'll have adequate calendar coverage to make sure CWI is properly intensive. Also note that as CWI progresses students will become increasingly capable, so we should put more introductory topics toward the beginning and topics that require more background that is covered in other lectures toward the end. Bonus points for explicitly listing pre-requisites.
 
+# johnny honestly
+
+I will keep general office hours, during which time I can be found, most often, in the ballroom of the OMNI, dancing, shirtless, and beating on a bass gong.  During this office, I shall accept tributes, and consider your problem.  If the tributes please ZARDOZ, I will perform a many splendored spell.
+
+Dates and hours tbd.
+
+Pre-reqs:  You should probably be a total idiot.  ZARDOZ does enjoy smart people very long.
+
 # substack
 
 I would like to give workshops and presentations about:

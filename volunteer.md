@@ -25,7 +25,7 @@ If you can plan this far in advance, dates for your presentation and mentoring w
 
 # johnny honestly
 
-I will keep general office hours, during which time I can be found, most often, in the ballroom of the OMNI, dancing, shirtless, and beating on a bass gong.  During this office, I shall accept tributes, and consider your problem.  If the tributes please ZARDOZ, I will perform a many splendored incantation.
+I will keep general mentoring hours, during which time I can be found in the ballroom of the OMNI, singing, dancing, shirtless and beating on a bass gong.  During these times, I shall accept tributes, and consider your problem.  If the tributes please ZARDOZ, I will perform a many splendored incantation.
 
 Dates and hours tbd.
 

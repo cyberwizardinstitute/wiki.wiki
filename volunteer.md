@@ -29,7 +29,7 @@ I will keep general office hours, during which time I can be found, most often, 
 
 Dates and hours tbd.
 
-Pre-reqs:  You should probably be a total idiot.  ZARDOZ does not enjoy smart people long.
+Pre-reqs:  You should probably be a total idiot.  ZARDOZ does not enjoy smart people.
 
 # substack
 

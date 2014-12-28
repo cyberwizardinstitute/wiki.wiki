@@ -1,4 +1,8 @@
-Until the real calendar is up, use this page to volunteer for giving a presentation (along with a workshop afterwards ideally) and to volunteer to mentor for blocks of time. Right now the plan is to run weekdays from January 5th through 30th, but we can also have weekend events if that suits volunteer schedules better. Tuesday evenings will be show and tell night.
+Calendar is up: http://cyber.wizard.institute/calendar.html
+
+Please use the calendar to volunteer for giving a presentation/workshop and to volunteer to mentor for blocks of time. You can add the details below & link to it from the calendar.
+
+Right now the plan is to run weekdays from January 5th through 30th, but we can also have weekend events if that suits volunteer schedules better. Tuesday evenings will be show and tell night.
 
 You can also volunteer to help facilitate a workshop/lesson that has already been posted. Lectures should ideally come accompanied with lecture notes and a workshop peer-learning section afterward building mini projects based on the topics covered in the lesson. We'll link to all the course materials and student projects from the website when everything is finished.
 

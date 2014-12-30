@@ -1,4 +1,4 @@
-cyberwizard institute curiculum
+cyberwizard institute curriculum
 
 # unix
 

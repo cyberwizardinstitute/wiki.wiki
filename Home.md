@@ -42,10 +42,15 @@ using the linux command-line with bash
 * npm
 * leveldb
 
+# interactive programming
+* REPL
+* Live Coding
+
 # front-end programming
 
 * html
 * css
+* browser APIs: audio, visual, network, DOM, etc
 * events
 * browserify
 * ajax

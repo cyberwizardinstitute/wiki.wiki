@@ -16,7 +16,7 @@ List of good, free online resources, categorized by subject.  Add books, website
 
 # Unix 
 
-# HTML5, DOM, Front-end Web Development
+# HTML5 and Front-end Web Development
 * Mozilla's Developer Network [MDN](https://developer.mozilla.org/en-US/) provides a great reference for open web standards, Javascript, the DOM, and general web development.
 * Articles and demos of HTML5 APIs [HTML5 Rocks](http://www.html5rocks.com/en/)
 * [Browserify](browserify.org), the modular, front-end build complex powered by NPM

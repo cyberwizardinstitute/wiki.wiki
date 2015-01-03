@@ -16,5 +16,5 @@ List of good, free online resources, categorized by subject.  Add books, website
 # html5
 
 # Mac OSX
-[homebrew](http://brew.sh/) - package management for OSX
-[A helpful repo for installing build tools for OSX development](https://github.com/kennethreitz/osx-gcc-installer)
+* [homebrew](http://brew.sh/) - package management for OSX
+* [A helpful repo for installing build tools for OSX development](https://github.com/kennethreitz/osx-gcc-installer)

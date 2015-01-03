@@ -1,11 +1,13 @@
 List of good, free online resources, categorized by subject.  Add books, websites, apps, docs, repos, etc.
 
 # Javascript
+* [Eloquent Javascript](http://eloquentjavascript.net/), one of the best books on the subject, with interactive tutorials.
+* Interactive code lessons [Node School](nodeschool.io), some of which cover basic and advanced JS.
 
 # Node.js
 * Install [Node.js](https://modejs.org)
 * Node.js [API Reference](http://nodejs.org/api/)
-* Interactive code lessons [Node School](nodeschool.io)
+* Interactive code lessons [Node School](nodeschool.io), many of which are Node.js specific.
 
 # Git
 * Node School Git [Interactive Tutorials] (https://github.com/jlord/git-it)

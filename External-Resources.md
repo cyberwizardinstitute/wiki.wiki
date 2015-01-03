@@ -8,7 +8,7 @@ List of good, free online resources, categorized by subject.  Add books, website
 * Interactive code lessons [Node School](nodeschool.io)
 
 # Git
-* [Node School Git Interactive Tutorials] (https://github.com/jlord/git-it)
+* Node School Git [Interactive Tutorials] (https://github.com/jlord/git-it)
 
 # Shell / Bash
 

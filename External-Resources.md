@@ -1,7 +1,15 @@
 List of good, free online resources, categorized by subject.  Add books, websites, apps, docs, repos, etc.
 
+# Unix 
+
+# Shell / Bash
+* excellent short video tutorials on the basics of bash: http://pgbovine.net/command-line-tutorial.htm . highly recommended for folks who are totally new to the command line.
+* intro to writing shell scripts: http://linuxcommand.org/lc3_writing_shell_scripts.php
+* _the linux command line_ by william shotts - excellent book for the new command line user. full text available for free at http://linuxcommand.org/tlcl.php.
+
 # Javascript
 * [Eloquent Javascript](http://eloquentjavascript.net/), one of the best books on the subject, with interactive tutorials.
+* http://jsforcats.com/ - A+ short intro.
 * Interactive code lessons [Node School](nodeschool.io), some of which cover basic and advanced JS.
 
 # Node.js
@@ -9,12 +17,10 @@ List of good, free online resources, categorized by subject.  Add books, website
 * Node.js [API Reference](http://nodejs.org/api/)
 * Interactive code lessons [Node School](nodeschool.io), many of which are Node.js specific.
 
-# Git
+# Git & Github
+* excellent short video tutorial on git: https://www.youtube.com/watch?v=u2rZLVWOWvs
+* excellent short video tutorial on github: https://www.youtube.com/watch?v=3cMP4oBKO34
 * Node School Git [Interactive Tutorials] (https://github.com/jlord/git-it)
-
-# Shell / Bash
-
-# Unix 
 
 # HTML5 and Front-end Web Development
 * Mozilla's Developer Network [MDN](https://developer.mozilla.org/en-US/) provides a great reference for open web standards, Javascript, the DOM, and general web development.
@@ -28,3 +34,6 @@ List of good, free online resources, categorized by subject.  Add books, website
 # Mac OSX
 * [homebrew](http://brew.sh/) - package management for OSX
 * [A helpful repo for installing build tools for OSX development](https://github.com/kennethreitz/osx-gcc-installer)
+
+# What's programming all about?
+* some things to get you started thinking about the kinds of things computers do: http://pgbovine.net/computer-science.htm

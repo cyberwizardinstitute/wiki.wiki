@@ -4,6 +4,7 @@ List of good, free online resources, categorized by subject.  Add books, website
 
 # Node.js
 * Install [Node.js](https://modejs.org)
+* Node.js [API Reference](http://nodejs.org/api/)
 * Interactive code lessons [Node School](nodeschool.io)
 
 # Git

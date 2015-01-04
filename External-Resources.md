@@ -32,6 +32,12 @@ List of good, free online resources, categorized by subject.  Add books, website
 
 # CSS
 
+# Regular Expressions
+
+* _Mastering Regular Expressions_ by Jeffrey Friedl. [full text here](http://dl.e-book-free.com/2013/07/mastering_regular_expressions_third_edition.pdf).
+* [Regular Expressions on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
+* http://www.regexr.com/ - excellent interactive site for trying out and learning regex.
+
 # Mac OSX
 * [homebrew](http://brew.sh/) - package management for OSX
 * [A helpful repo for installing build tools for OSX development](https://github.com/kennethreitz/osx-gcc-installer)

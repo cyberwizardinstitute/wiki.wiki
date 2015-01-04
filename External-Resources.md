@@ -6,6 +6,7 @@ List of good, free online resources, categorized by subject.  Add books, website
 * excellent short video tutorials on the basics of bash: http://pgbovine.net/command-line-tutorial.htm . highly recommended for folks who are totally new to the command line.
 * intro to writing shell scripts: http://linuxcommand.org/lc3_writing_shell_scripts.php
 * _the linux command line_ by william shotts - excellent book for the new command line user. full text available for free at http://linuxcommand.org/tlcl.php.
+* [command line mystery!](https://github.com/veltman/clmystery)
 
 # Javascript
 * [Eloquent Javascript](http://eloquentjavascript.net/), one of the best books on the subject, with interactive tutorials.

@@ -1,7 +1,7 @@
 To confirm yourself as a participant in the institute, please add your GitHub username (and your name, if you want) below. If you have any ideas for projects or specific areas you want to focus on, feel free to add that info (it's ok if you don't know).
 
 Also, our discussion forum is at https://github.com/cyberwizardinstitute/discussion/issues. Feel free to post anything there and click the "Watch" button on that page to get notified of updates.
-* [ScottP](https://github.com/ScottPesetsky) - Excited to wizard up to full stack JavaScript with node.js. I'm developing tools for attorneys, and generally seeking happiness. I'm available for study sessions, so feel free to hit me up. 
+* [ScottP](https://github.com/ScottPesetsky) - Excited to wizard up to full stack JavaScript with node.js. I'm developing tools for legal professionals, and generally seeking happiness. I'm available for study sessions, so feel free to hit me up. Let me know if you're seeking a project, I've got lots and need help! 
 * [Cappn](https://github.com/Cappn)
 * [mk30](https://github.com/mk30) (Marina) - interested in svg animation, making mashups, and doing more with [voxel.js](http://voxeljs.com/)
 * [mgruesbeck](https://github.com/mgruesbeck) (Melvin) - interested in learning the thought process of a good programmer and how internet works. I plan on focusing on JavaScript, NodeJS, Linux tools, databases and the web.

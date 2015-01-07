@@ -31,6 +31,7 @@ List of good, free online resources, categorized by subject.  Add books, website
 * [Node Module Club](node.module.club) - like requirebin, except for "live code".
 
 # CSS
+* http://learnlayout.com/clearfix.html - short intro to css layouts with hamsters.
 
 # Regular Expressions
 

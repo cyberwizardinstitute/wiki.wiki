@@ -12,6 +12,10 @@ List of good, free online resources, categorized by subject.  Add books, website
 * [Eloquent Javascript](http://eloquentjavascript.net/), one of the best books on the subject, with interactive tutorials.
 * http://jsforcats.com/ - A+ short intro.
 * Interactive code lessons [Node School](nodeschool.io), some of which cover basic and advanced JS.
+* Coderbyte - toy problems to practice your JavaScript (or any language) skills. (http://coderbyte.com/CodingArea/Challenges/).
+* [JavaScriptIsSexy](http://javascriptissexy.com/) has some good information about JavaScript in some depth. For example, here's a post on scope and hoisting [here](http://javascriptissexy.com/javascript-variable-scope-and-hoisting-explained/).
+* [Learn JavaScript Design Patterns](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
+* Clearinghouse of JavaScript resources - [Superhero.js](http://superherojs.com/).
 
 # Node.js
 * Install [Node.js](https://modejs.org)
@@ -42,6 +46,9 @@ List of good, free online resources, categorized by subject.  Add books, website
 # Mac OSX
 * [homebrew](http://brew.sh/) - package management for OSX
 * [A helpful repo for installing build tools for OSX development](https://github.com/kennethreitz/osx-gcc-installer)
+
+# Tutorials About Everything
+* [Bento](https://www.bento.io/) has curated tutorials about HTML, CSS, JavaScript, Databases, and more!
 
 # What's programming all about?
 * some things to get you started thinking about the kinds of things computers do: http://pgbovine.net/computer-science.htm

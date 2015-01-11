@@ -10,6 +10,7 @@ List of good, free online resources, categorized by subject.  Add books, website
 
 # Javascript
 * [Eloquent Javascript](http://eloquentjavascript.net/), one of the best books on the subject, with interactive tutorials.
+* [Free Code Camp](http://freecodecamp.com/), an opinionated JavaScript and Node.js curriculum with an active community. Completely free and browser-based.
 * http://jsforcats.com/ - A+ short intro.
 * Interactive code lessons [Node School](nodeschool.io), some of which cover basic and advanced JS.
 * Coderbyte - toy problems to practice your JavaScript (or any language) skills. (http://coderbyte.com/CodingArea/Challenges/).
@@ -26,6 +27,7 @@ List of good, free online resources, categorized by subject.  Add books, website
 * excellent short video tutorial on git: https://www.youtube.com/watch?v=u2rZLVWOWvs
 * excellent short video tutorial on github: https://www.youtube.com/watch?v=3cMP4oBKO34
 * Node School Git [Interactive Tutorials] (https://github.com/jlord/git-it)
+* [Try Git](https://try.github.io/levels/1/challenges/1) A fast interactive intro to Git in the browser
 
 # HTML5 and Front-end Web Development
 * Mozilla's Developer Network [MDN](https://developer.mozilla.org/en-US/) provides a great reference for open web standards, Javascript, the DOM, and general web development.
@@ -42,6 +44,7 @@ List of good, free online resources, categorized by subject.  Add books, website
 * _Mastering Regular Expressions_ by Jeffrey Friedl. [full text here](http://dl.e-book-free.com/2013/07/mastering_regular_expressions_third_edition.pdf).
 * [Regular Expressions on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
 * http://www.regexr.com/ - excellent interactive site for trying out and learning regex.
+* [RegexOne](http://regexone.com/) - an interactive one-hour tutorial for regex.
 
 # Mac OSX
 * [homebrew](http://brew.sh/) - package management for OSX

@@ -1,3 +1,12 @@
+Volunteer for the 2015 August 2 week cyberwizard here!
+
+# substack
+
+I'll be reprising my role as a facilitator for the August round of cyberwiz. I can cover old ground with the existing lecture notes and give new presentations about javascript, node.js, leveldb, svg, and more!
+
+---
+ARCHIVE: January 2015 Cyberwizard
+
 Calendar is up: http://cyber.wizard.institute/calendar.html
 
 Please use the calendar to volunteer for giving a presentation/workshop and to volunteer to mentor for blocks of time. You can add the details below & link to it from the calendar.

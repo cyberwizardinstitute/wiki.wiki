@@ -1,5 +1,9 @@
 Volunteer for the 2015 August 2 week cyberwizard here!
 
+# David Valdman
+
+I can talk about building an Event Emitter from scratch to building Streams and Promises and other FRP techniques. Even though there is great library support for such things, seeing them built is a great way of dispelling their  m y s t e r y...
+
 # substack
 
 I'll be reprising my role as a facilitator for the August round of cyberwiz. I can cover old ground with the existing lecture notes and give new presentations about javascript, node.js, leveldb, svg, and more!

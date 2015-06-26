@@ -16,6 +16,7 @@ I'd be happy to help cover basic programming & computer systems stuff, and/but I
 * playing with signals like pictures & sound
 * making 'art' (which in this day & age roughly means 'knowing Cartesian coordinates')
 * React
+* Meteor
 * I dunno, other stuff?
 
 ---

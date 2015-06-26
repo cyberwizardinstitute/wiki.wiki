@@ -8,13 +8,14 @@ I can talk about building an Event Emitter from scratch to building Streams and 
 
 I'll be reprising my role as a facilitator for the August round of cyberwiz. I can cover old ground with the existing lecture notes and give new presentations about javascript, node.js, leveldb, svg, and more!
 
-# joshuahhh
+# [joshuahhh](http://joshuahhh.com)
 
 I'd be happy to help cover basic programming & computer systems stuff, and/but I'd be especially interested in covering:
 * anything mathy
 * data stuff (scraping, cleaning, processing, visualization)
 * playing with signals like pictures & sound
 * making 'art' (which in this day & age roughly means 'knowing Cartesian coordinates')
+* React
 * I dunno, other stuff?
 
 ---

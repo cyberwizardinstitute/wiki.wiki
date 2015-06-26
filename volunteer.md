@@ -1,5 +1,9 @@
 Volunteer for the 2015 August 2 week cyberwizard here!
 
+#[Edgar Humberto](https://github.com/thiswildorchid)
+I would love to speak about Angular 2.0 or Functional Reactive Programming :)
+
+
 # David Valdman
 
 I can talk about building an Event Emitter from scratch to building Streams and Promises and other FRP techniques. Even though there is great library support for such things, seeing them built is a great way of dispelling their  m y s t e r y...

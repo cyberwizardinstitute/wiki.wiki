@@ -8,9 +8,9 @@ Browserify: I would like to give an overview of browserify, how to use it, some 
 I would love to speak about Angular 2.0 or Functional Reactive Programming :)
 
 
-# David Valdman
+#[David Valdman](https://github.com/dmvaldman)
 
-I can talk about building an Event Emitter from scratch to building Streams and Promises and other FRP techniques. Even though there is great library support for such things, seeing them built is a great way of dispelling their  m y s t e r y...
+I can talk about building an Event Emitter from scratch leading into building Streams, Promises and other FRP concepts. Even though there is great library support for such things, seeing them built is a great way of dispelling their  m y s t e r y...
 
 # substack
 

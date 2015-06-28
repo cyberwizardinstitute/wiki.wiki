@@ -2,6 +2,7 @@ Volunteer for the 2015 August 2 week cyberwizard here!
 
 #[David Wee](https://github.com/rook2pawn) 
 Browserify: I would like to give an overview of browserify, how to use it, some demonstrations, and its many many benefits (npm module accessibility, structure with requires etc)! 
+And I think a good related followup discussion would be an introduction to shoe and some fun things to do with it like mux-demux, dnode, through/2.
 
 
 #[Edgar Humberto](https://github.com/thiswildorchid)

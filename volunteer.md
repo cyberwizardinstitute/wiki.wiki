@@ -1,5 +1,18 @@
 Volunteer for the 2015 August 2 week cyberwizard here!
 
+#[Thomas Levine](https://thomaslevine.com)
+Maybe I can make it for a long weekend. If I do, it'll be something like the
+[recommended articles on my website](https://thomaslevine.com/recommended/)
+or one of these.
+
+* Replacing parts inside of laptops, or otherwise disassembling and fixing them
+* [Making your personal website](https://thomaslevine.com/!/making-your-personal-website/)
+* [Algorithm games](http://thomaslevine.com/!/real-world-algorithms/)
+* Data structure games, like
+    [bits](http://thomaslevine.com/!/bits/) and
+    [lists](http://thomaslevine.com/!/linked-lists/)
+* [Command line things](http://thomaslevine.com/!/switching-to-command-line/)
+
 #[David Wee](https://github.com/rook2pawn) 
 Browserify: I would like to give an overview of browserify, how to use it, some demonstrations, and its many many benefits (npm module accessibility, structure with requires etc)! 
 

@@ -40,6 +40,14 @@ I'd be happy to help cover basic programming & computer systems stuff, and/but I
 * Meteor
 * I dunno, other stuff?
 
+# [colin](http://github.com/ultralame)
+
+I've been using JavaScript to build things quite a bit since attending the Institute in January. I'll be available from 10th through the 15th to help out and would be happy to speak on the following topics:
+* understanding asynchronous callbacks in Node (and how to use promises)
+* making simple hardware prototypes using Node, Arduino and Johnny Five
+* making interactive 3D art using Three.js
+* making interactive 2D using P5.js
+* controlling your phone with JavaScript using React Native
 ---
 ---
 ---
@@ -228,7 +236,7 @@ I plan on attending the entire institute. I am willing to facilitate any number 
 
 #[Ryan Jarvinen](http://twitter.com/ryanj)
 I'm available any time in January and would be happy to teach workshops on any of the following topics:
-+ Deploying to "the Cloud" with Git + OpenShift (open source could hosting basics, some git experience is a plus)
++ Deploying to "my Butt" with Git + OpenShift (open source could hosting basics, some git experience is a plus)
 + Mighty Mighty Microframeworks - a comparison / overview of Express, Restify, HAPI, Bottle, Flask, Sinatra, and Silex
 + Choose you own Adventure: Easy Open Source Spatial Stacks featuring LeafletJS (an add-on for the microframeworks talk where we add PostGIS, mongoDB, or any other DB that supports spatial queries in order to draw pins on a map)
 + Getting RESTless with MeteorJS - an introduction to client side dev and mongoDB in the browser with meteorJS (realtime)

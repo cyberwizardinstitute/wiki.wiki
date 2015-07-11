@@ -46,7 +46,7 @@ I've been using JavaScript to build things quite a bit since attending the Insti
 * understanding asynchronous callbacks in Node (and how to use promises)
 * making simple hardware prototypes using Node, Arduino and Johnny Five
 * making interactive 3D art using Three.js
-* making interactive 2D using P5.js
+* making interactive 2D art using P5.js
 * controlling your phone with JavaScript using React Native
 
 ---

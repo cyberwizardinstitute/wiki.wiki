@@ -42,12 +42,13 @@ I'd be happy to help cover basic programming & computer systems stuff, and/but I
 
 # [colin](http://github.com/ultralame)
 
-I've been using JavaScript to build things quite a bit since attending the Institute in January. I'll be available from 10th through the 15th to help out and would be happy to speak on the following topics:
+I've been using JavaScript to build things quite a bit since attending the Institute in January. I'll be available August 10-15 to help out and would be happy to speak on the following topics if people are interested:
 * understanding asynchronous callbacks in Node (and how to use promises)
 * making simple hardware prototypes using Node, Arduino and Johnny Five
 * making interactive 3D art using Three.js
 * making interactive 2D using P5.js
 * controlling your phone with JavaScript using React Native
+
 ---
 ---
 ---

@@ -2,10 +2,8 @@ To confirm yourself as a participant in the institute, please add your GitHub us
 
 Also, our discussion forum is at https://github.com/cyberwizardinstitute/discussion/issues. Feel free to post anything there and click the "Watch" button on that page to get notified of updates.
 
-* [adjavaherian](https://github.com/adjavaherian) (Amir) - I'd make a good TA. Might be able to present some slides on Node, Gulp, React, Mocha or even IOS on a separate track.  Also, super interested in 
-+ [Processing.org](https://processing.org/) and [Three.js](http://threejs.org/) for visualizations
-+ Midi and Arduino for Bleep Boop
-+ [Cylon.js](http://cylonjs.com/) and [Bitcraze.io](https://github.com/bitcraze) for robotic quadrocopters
+* [adjavaherian](https://github.com/adjavaherian) (Amir) - I'd make a good TA. Might be able to present some slides on Node, Gulp, React, Mocha or even IOS on a separate track.  Also, super interested in  [Processing.org](https://processing.org/) and [Three.js](http://threejs.org/) for visualizations,
+Midi and Arduino for Bleep Boop, [Cylon.js](http://cylonjs.com/) and [Bitcraze.io](https://github.com/bitcraze) for robotic quadrocopters.
 * [ScottP](https://github.com/ScottPesetsky) - Excited to wizard up to full stack JavaScript with node.js. I'm developing tools for legal professionals, and generally seeking happiness. I'm available for study sessions, so feel free to hit me up. Let me know if you're seeking a project, I've got lots and need help! 
 * [Cappn](https://github.com/Cappn)
 * [mk30](https://github.com/mk30) (Marina) - interested in svg animation, making mashups, and doing more with [voxel.js](http://voxeljs.com/)

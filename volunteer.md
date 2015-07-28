@@ -49,6 +49,14 @@ I've been using JavaScript to build things quite a bit since attending the Insti
 * making interactive 2D art using P5.js
 * controlling your phone with JavaScript using React Native
 
+# [Morgan 'ARR!' Allen](http://github.com/morganrallen)
+
+All the things!
+* javascript
+* microcontrollers
+
+Do you need anything more? ;)
+
 ---
 ---
 ---

@@ -1,4 +1,10 @@
 Volunteer for the 2015 August 2 week cyberwizard here!
+#[Maribel Gordon](github.com/outdoorsole)
+I'll be participating as a student/volunteer. I can help with questions about:
+* Intro HTML/CSS
+* Intro JavaScript - working with Objects/Arrays, & Functions: Scope, Closures, Callbacks
+* will also add more details, to be continued...
+
 
 #[Thomas Levine](https://thomaslevine.com)
 Maybe I can make it for a long weekend. If I do, it'll be something like the

@@ -9,11 +9,19 @@ halliday
 * [introducing regl](https://www.youtube.com/watch?v=ZC6N6An5FVY) - talk by mikola
 lysenko
 
-tutorials:
+articles:
 
 * http://chinedufn.com/ - loads of excellent tutorials by Chinedu Francis Nwafili
 * [Procedural Generation of 2D Space Scenes in WebGL](http://wwwtyro.net/2016/10/22/2D-space-scene-procgen.html) by rye terrell 
 * [making a vector globe](https://substack.neocities.org/tutorial/vglobe/) by james halliday
+* [Making Faster Fragment Shaders by Using Tessellation Shaders](https://erkaman.github.io/posts/tess_opt.html) by erkaman
+
+examples:
+
+* [I made some weird animations in WebGL](https://erkaman.github.io/posts/regl_anim.html) by erkaman
+* https://github.com/substack/glart/
+* https://github.com/mk30/regl-demo-reel
+* http://regl.party/examples
 
 
 courses:
@@ -24,3 +32,7 @@ reference docs:
 
 * [regl](http://regl.party)
 * [the regl api](https://github.com/regl-project/regl/blob/gh-pages/API.md)
+
+papers:
+
+* [My Master's Thesis: "Comparing a Clipmap to a Sparse Voxel Octree for Global Illumination"](https://erkaman.github.io/posts/masters_thesis.html)

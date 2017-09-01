@@ -9,6 +9,10 @@ halliday
 * [introducing regl](https://www.youtube.com/watch?v=ZC6N6An5FVY) - talk by mikola
 lysenko
 
+interactive workshops:
+
+* [shader school](https://github.com/stackgl/shader-school)
+
 articles:
 
 * http://chinedufn.com/ - loads of excellent tutorials by Chinedu Francis Nwafili
@@ -23,6 +27,13 @@ examples:
 * https://github.com/mk30/regl-demo-reel
 * http://regl.party/examples
 
+useful libraries:
+
+* https://www.npmjs.com/package/gl-vec3
+* https://www.npmjs.com/package/gl-mat4
+* https://www.npmjs.com/package/bunny
+* https://www.npmjs.com/package/obj2sc - convert .obj to json
+* https://www.npmjs.com/package/360-image-viewer
 
 courses:
 

@@ -37,11 +37,10 @@ useful libraries:
 * https://www.npmjs.com/package/bunny
 * https://www.npmjs.com/package/icosphere
 * https://www.npmjs.com/package/glsl-noise
+* https://www.npmjs.com/package/glsl-curl-noise
 * https://www.npmjs.com/package/cube-mesh
 * https://www.npmjs.com/package/obj2sc - convert .obj to json
 * https://www.npmjs.com/package/glslify
-* https://www.npmjs.com/package/360-image-viewer
-* https://www.npmjs.com/package/google-panorama-equirectangular
 * https://www.npmjs.com/package/glsl-quads-to-tris
 * https://www.npmjs.com/package/glsl-atmosphere
 
@@ -60,6 +59,7 @@ useful libraries:
 * https://www.npmjs.com/package/glsl-specular-ward
 * https://www.npmjs.com/package/glsl-diffuse-lambert
 * https://www.npmjs.com/package/glsl-ggx
+* https://www.npmjs.com/package/glsl-point-light
 
 * https://www.npmjs.com/package/glsl-camera-ray
 * https://www.npmjs.com/package/glsl-turntable-camera
@@ -69,8 +69,10 @@ useful libraries:
 * https://www.npmjs.com/package/glsl-look-at
 * https://www.npmjs.com/package/perspective-camera
 
+* https://www.npmjs.com/package/glsl-circular-arc
 * https://www.npmjs.com/package/glsl-worley
 * https://www.npmjs.com/package/glsl-gradient-palette
+* https://www.npmjs.com/package/glsl-colormap
 * https://www.npmjs.com/package/glsl-fog
 
 * https://www.npmjs.com/package/glsl-hash-blur
@@ -92,6 +94,11 @@ useful libraries:
 * https://www.npmjs.com/package/geojson2obj
 * https://www.npmjs.com/package/glsl-sharpen
 * https://www.npmjs.com/package/glsl-edge-detection
+* https://www.npmjs.com/package/webgl-texture3d
+
+* https://www.npmjs.com/package/360-image-viewer
+* https://www.npmjs.com/package/google-panorama-equirectangular
+* https://www.npmjs.com/package/extract-streetview
 
 courses:
 

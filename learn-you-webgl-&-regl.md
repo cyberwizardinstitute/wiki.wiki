@@ -105,3 +105,5 @@ papers:
 
 * [My Master's Thesis: "Comparing a Clipmap to a Sparse Voxel Octree for Global Illumination"](https://erkaman.github.io/posts/masters_thesis.html)
 * [Reconstruction and Representation of 3D Objects with Radial Basis Functions](http://www.cs.jhu.edu/~misha/Fall05/Papers/carr01.pdf)
+* [Interactive Modeling and Authoring of Climbing Plants](http://web340.server8.webgo24.de/pirk_info/papers/Haedrich.etal-2017-ClimbingPlants.pdf)
+* [Efficient barycentric point sampling on meshes](https://arxiv.org/abs/1708.07559)

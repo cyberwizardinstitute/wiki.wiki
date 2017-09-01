@@ -11,7 +11,7 @@ lysenko
 
 tutorials:
 
-* there are many, many excellent tutorials on http://chinedufn.com/, the website of Chinedu Francis Nwafili
+* http://chinedufn.com/ - loads of excellent tutorials by Chinedu Francis Nwafili
 * [Procedural Generation of 2D Space Scenes in WebGL](http://wwwtyro.net/2016/10/22/2D-space-scene-procgen.html) by rye terrell 
 * [making a vector globe](https://substack.neocities.org/tutorial/vglobe/) by james halliday
 

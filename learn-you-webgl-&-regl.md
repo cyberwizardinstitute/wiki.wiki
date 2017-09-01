@@ -28,19 +28,30 @@ examples:
 * https://github.com/mk30/regl-demo-reel
 * http://regl.party/examples
 
-useful libraries:
+libraries:
 
 * https://www.npmjs.com/package/gl-vec3
 * https://www.npmjs.com/package/gl-mat4
 * https://www.npmjs.com/package/gl-quad
 * https://www.npmjs.com/package/glsl-pi
 * https://www.npmjs.com/package/angle-normals
+* https://www.npmjs.com/package/resl
 * https://www.npmjs.com/package/bunny
 * https://www.npmjs.com/package/icosphere
+* https://www.npmjs.com/package/column-mesh
+* https://www.npmjs.com/package/regl-arc
 * https://www.npmjs.com/package/glsl-noise
 * https://www.npmjs.com/package/glsl-curl-noise
 * https://www.npmjs.com/package/cube-mesh
 * https://www.npmjs.com/package/obj2sc - convert .obj to json
+* https://www.npmjs.com/package/regl-camera
+* https://www.npmjs.com/package/implicit-mesh
+* https://www.npmjs.com/package/mixmap
+* https://www.npmjs.com/package/regl-vr
+* https://www.npmjs.com/package/regl-stereob
+* https://www.npmjs.com/package/multi-regl
+* https://www.npmjs.com/package/multi-regl-transform
+* https://www.npmjs.com/package/regl-component
 * https://www.npmjs.com/package/glslify
 * https://www.npmjs.com/package/glsl-quads-to-tris
 * https://www.npmjs.com/package/glsl-atmosphere
@@ -58,7 +69,6 @@ useful libraries:
 * https://www.npmjs.com/package/glsl-diffuse-lambert
 * https://www.npmjs.com/package/glsl-ggx
 * https://www.npmjs.com/package/glsl-point-light
-
 * https://www.npmjs.com/package/glsl-camera-ray
 * https://www.npmjs.com/package/glsl-turntable-camera
 * https://www.npmjs.com/package/glsl-directional-light
@@ -67,6 +77,7 @@ useful libraries:
 * https://www.npmjs.com/package/glsl-look-at
 * https://www.npmjs.com/package/perspective-camera
 * https://www.npmjs.com/package/glsl-circular-arc
+* https://www.npmjs.com/package/regl-feedback
 * https://www.npmjs.com/package/glsl-worley
 * https://www.npmjs.com/package/glsl-gradient-palette
 * https://www.npmjs.com/package/glsl-colormap

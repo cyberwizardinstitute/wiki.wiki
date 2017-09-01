@@ -108,3 +108,7 @@ papers:
 * [Interactive Modeling and Authoring of Climbing Plants](http://web340.server8.webgo24.de/pirk_info/papers/Haedrich.etal-2017-ClimbingPlants.pdf)
 * [Efficient barycentric point sampling on meshes](https://arxiv.org/abs/1708.07559)
 * [Merging B-spline curves or surfaces using matrix representation](http://www.jcgt.org/published/0006/03/01/)
+* [Laplacian Surface Editing](https://igl.ethz.ch/projects/Laplacian-mesh-processing/Laplacian-mesh-editing/laplacian-mesh-editing.pdf)
+* [Shape Transformation Using Variational Implicit Functions](https://www.cc.gatech.edu/~turk/my_papers/schange.pdf)
+* [An Intuitive Framework for Real-Time Freeform Modeling](https://www.graphics.rwth-aachen.de/media/papers/modeling1.pdf)
+* [Local Barycentric Coordinates](http://staff.ustc.edu.cn/~juyong/LBC.html)

@@ -31,9 +31,67 @@ useful libraries:
 
 * https://www.npmjs.com/package/gl-vec3
 * https://www.npmjs.com/package/gl-mat4
+* https://www.npmjs.com/package/gl-quad
+* https://www.npmjs.com/package/glsl-pi
+* https://www.npmjs.com/package/angle-normals
 * https://www.npmjs.com/package/bunny
+* https://www.npmjs.com/package/icosphere
+* https://www.npmjs.com/package/glsl-noise
+* https://www.npmjs.com/package/cube-mesh
 * https://www.npmjs.com/package/obj2sc - convert .obj to json
+* https://www.npmjs.com/package/glslify
 * https://www.npmjs.com/package/360-image-viewer
+* https://www.npmjs.com/package/google-panorama-equirectangular
+* https://www.npmjs.com/package/glsl-quads-to-tris
+* https://www.npmjs.com/package/glsl-atmosphere
+
+* https://www.npmjs.com/package/glsl-face-normal
+
+* https://www.npmjs.com/package/extrude-polyline
+* https://www.npmjs.com/package/screen-projected-lines
+* https://www.npmjs.com/package/polyline-normals
+
+* https://www.npmjs.com/package/glsl-specular-cook-torrance
+* https://www.npmjs.com/package/glsl-specular-beckmann
+* https://www.npmjs.com/package/glsl-godrays
+* https://www.npmjs.com/package/glsl-specular-blinn-phong
+* https://www.npmjs.com/package/glsl-diffuse-oren-nayar
+* https://www.npmjs.com/package/glsl-specular-phong
+* https://www.npmjs.com/package/glsl-specular-ward
+* https://www.npmjs.com/package/glsl-diffuse-lambert
+* https://www.npmjs.com/package/glsl-ggx
+
+* https://www.npmjs.com/package/glsl-camera-ray
+* https://www.npmjs.com/package/glsl-turntable-camera
+* https://www.npmjs.com/package/glsl-directional-light
+* https://www.npmjs.com/package/glsl-proj4-camera
+* https://www.npmjs.com/package/glsl-raytrace
+* https://www.npmjs.com/package/glsl-look-at
+* https://www.npmjs.com/package/perspective-camera
+
+* https://www.npmjs.com/package/glsl-worley
+* https://www.npmjs.com/package/glsl-gradient-palette
+* https://www.npmjs.com/package/glsl-fog
+
+* https://www.npmjs.com/package/glsl-hash-blur
+* https://www.npmjs.com/package/glsl-ascii-filter
+* https://www.npmjs.com/package/glsl-crosshatch-filter
+* https://www.npmjs.com/package/glsl-halftone
+* https://www.npmjs.com/package/gl-textured-quad
+* https://www.npmjs.com/package/glsl-film-grain
+* https://www.npmjs.com/package/glsl-dither
+
+* https://www.npmjs.com/package/glsl-cornell-box
+* https://www.npmjs.com/package/glsl-checker
+
+* https://www.npmjs.com/package/gl-skydome-sun
+* https://www.npmjs.com/package/gl-checker-background
+* https://www.npmjs.com/package/gl-vignette-background
+
+* https://www.npmjs.com/package/glsl-solid-wireframe
+* https://www.npmjs.com/package/geojson2obj
+* https://www.npmjs.com/package/glsl-sharpen
+* https://www.npmjs.com/package/glsl-edge-detection
 
 courses:
 

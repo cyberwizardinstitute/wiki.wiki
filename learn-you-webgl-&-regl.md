@@ -43,13 +43,10 @@ useful libraries:
 * https://www.npmjs.com/package/glslify
 * https://www.npmjs.com/package/glsl-quads-to-tris
 * https://www.npmjs.com/package/glsl-atmosphere
-
 * https://www.npmjs.com/package/glsl-face-normal
-
 * https://www.npmjs.com/package/extrude-polyline
 * https://www.npmjs.com/package/screen-projected-lines
 * https://www.npmjs.com/package/polyline-normals
-
 * https://www.npmjs.com/package/glsl-specular-cook-torrance
 * https://www.npmjs.com/package/glsl-specular-beckmann
 * https://www.npmjs.com/package/glsl-godrays
@@ -68,13 +65,11 @@ useful libraries:
 * https://www.npmjs.com/package/glsl-raytrace
 * https://www.npmjs.com/package/glsl-look-at
 * https://www.npmjs.com/package/perspective-camera
-
 * https://www.npmjs.com/package/glsl-circular-arc
 * https://www.npmjs.com/package/glsl-worley
 * https://www.npmjs.com/package/glsl-gradient-palette
 * https://www.npmjs.com/package/glsl-colormap
 * https://www.npmjs.com/package/glsl-fog
-
 * https://www.npmjs.com/package/glsl-hash-blur
 * https://www.npmjs.com/package/glsl-ascii-filter
 * https://www.npmjs.com/package/glsl-crosshatch-filter
@@ -82,20 +77,16 @@ useful libraries:
 * https://www.npmjs.com/package/gl-textured-quad
 * https://www.npmjs.com/package/glsl-film-grain
 * https://www.npmjs.com/package/glsl-dither
-
 * https://www.npmjs.com/package/glsl-cornell-box
 * https://www.npmjs.com/package/glsl-checker
-
 * https://www.npmjs.com/package/gl-skydome-sun
 * https://www.npmjs.com/package/gl-checker-background
 * https://www.npmjs.com/package/gl-vignette-background
-
 * https://www.npmjs.com/package/glsl-solid-wireframe
 * https://www.npmjs.com/package/geojson2obj
 * https://www.npmjs.com/package/glsl-sharpen
 * https://www.npmjs.com/package/glsl-edge-detection
 * https://www.npmjs.com/package/webgl-texture3d
-
 * https://www.npmjs.com/package/360-image-viewer
 * https://www.npmjs.com/package/google-panorama-equirectangular
 * https://www.npmjs.com/package/extract-streetview
@@ -112,3 +103,4 @@ reference docs:
 papers:
 
 * [My Master's Thesis: "Comparing a Clipmap to a Sparse Voxel Octree for Global Illumination"](https://erkaman.github.io/posts/masters_thesis.html)
+* [Reconstruction and Representation of 3D Objects with Radial Basis Functions](http://www.cs.jhu.edu/~misha/Fall05/Papers/carr01.pdf)

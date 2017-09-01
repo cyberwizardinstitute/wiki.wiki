@@ -107,3 +107,4 @@ papers:
 * [Reconstruction and Representation of 3D Objects with Radial Basis Functions](http://www.cs.jhu.edu/~misha/Fall05/Papers/carr01.pdf)
 * [Interactive Modeling and Authoring of Climbing Plants](http://web340.server8.webgo24.de/pirk_info/papers/Haedrich.etal-2017-ClimbingPlants.pdf)
 * [Efficient barycentric point sampling on meshes](https://arxiv.org/abs/1708.07559)
+* [Merging B-spline curves or surfaces using matrix representation](http://www.jcgt.org/published/0006/03/01/)

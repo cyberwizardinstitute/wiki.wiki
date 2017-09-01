@@ -16,6 +16,7 @@ interactive workshops:
 articles:
 
 * http://chinedufn.com/ - loads of excellent tutorials by Chinedu Francis Nwafili
+* [drawing lines is hard](https://mattdesl.svbtle.com/drawing-lines-is-hard) by matt desl
 * [Procedural Generation of 2D Space Scenes in WebGL](http://wwwtyro.net/2016/10/22/2D-space-scene-procgen.html) by rye terrell 
 * [making a vector globe](https://substack.neocities.org/tutorial/vglobe/) by james halliday
 * [Making Faster Fragment Shaders by Using Tessellation Shaders](https://erkaman.github.io/posts/tess_opt.html) by erkaman

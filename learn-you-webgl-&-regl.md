@@ -1,13 +1,14 @@
 intros:
 
-* [from nothing to something in webgl using
-regl](http://rickyreusser.com/2016/12/07/from-nothing-to-something-in-webgl/) by
-ricky reusser
-* [loading and displaying a 3D mesh with regl](https://kitties.neocities.org/meshtutorial.html) by marina kukso
 * [fun with webgl](https://www.youtube.com/watch?v=Aq7diSfU9Cc) - talk by james
 halliday
 * [introducing regl](https://www.youtube.com/watch?v=ZC6N6An5FVY) - talk by mikola
 lysenko
+* [from nothing to something in webgl using
+regl](http://rickyreusser.com/2016/12/07/from-nothing-to-something-in-webgl/) by
+ricky reusser
+* [loading and displaying a 3D mesh with regl](https://kitties.neocities.org/meshtutorial.html) by marina kukso
+
 
 interactive workshops:
 
@@ -19,6 +20,7 @@ articles:
 * [drawing lines is hard](https://mattdesl.svbtle.com/drawing-lines-is-hard) by matt desl
 * [Procedural Generation of 2D Space Scenes in WebGL](http://wwwtyro.net/2016/10/22/2D-space-scene-procgen.html) by rye terrell 
 * [making a vector globe](https://substack.neocities.org/tutorial/vglobe/) by james halliday
+* [make an earth globe with fancy lighting](https://substack.neocities.org/globe-tutorial/) by james halliday
 * [Making Faster Fragment Shaders by Using Tessellation Shaders](https://erkaman.github.io/posts/tess_opt.html) by erkaman
 
 examples:

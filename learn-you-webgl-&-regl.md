@@ -25,12 +25,14 @@ articles:
 
 examples:
 
+* http://regl.party/examples
+* https://github.com/substack/glart/
+* [demos](https://github.com/rreusser/demos) by ricky reusser
 * [regl sketches](https://github.com/rreusser/demos/tree/master/regl-sketches/src) by ricky reusser
 * [Smoothly animating points with regl](https://github.com/rreusser/smoothly-animating-points-with-regl) by ricky reusser
-* [I made some weird animations in WebGL](https://erkaman.github.io/posts/regl_anim.html) by erkaman
-* https://github.com/substack/glart/
 * https://github.com/mk30/regl-demo-reel
-* http://regl.party/examples
+* [I made some weird animations in WebGL](https://erkaman.github.io/posts/regl_anim.html) by erkaman
+
 
 libraries:
 
